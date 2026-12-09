@@ -82,7 +82,8 @@ td.hl{background:#EAF7F6}
 .preco__big b{color:var(--ok)}
 
 .estoque{border:2px solid #F3C2C2;background:#FFF5F5;border-radius:16px;padding:16px 18px;margin:18px 0 26px}
-.estoque__t{font-size:18px;font-weight:700;color:#8E1F1F;display:flex;align-items:center;gap:10px}
+.estoque__t{font-size:18px;font-weight:700;color:#8E1F1F;line-height:1.4}
+.estoque__t .pulse{margin-right:8px;vertical-align:1px}
 .estoque__bar{height:12px;background:#F7D6D6;border-radius:99px;overflow:hidden;margin:12px 0 10px}
 .estoque__bar span{display:block;height:100%;background:linear-gradient(90deg,#FF5A5A,#D93A3A);border-radius:99px}
 .estoque p{font-size:16px;margin:0;color:#6B2A2A}

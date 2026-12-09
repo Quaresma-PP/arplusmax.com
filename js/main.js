@@ -5,11 +5,10 @@
   document.querySelectorAll(".js-hoje").forEach(function (el) { el.textContent = hoje; });
 
   // Checkout por kit (links de produto da CartPanda da ArMax), mantendo UTMs e o que a UTMify acrescentar.
-  // PREENCHER quando o Filipe mandar os links, ex.: "https://pagamentosprotegidos.com/checkout/123456789:1"
   var CHECKOUT = {
-    "1": "",
-    "2": "",
-    "3": ""
+    "1": "https://armax.mycartpanda.com/checkout/215141733:1",
+    "2": "https://armax.mycartpanda.com/checkout/215141731:1",
+    "3": "https://armax.mycartpanda.com/checkout/215141729:1"
   };
   var btn = document.getElementById("btn-comprar");
   function kitAtual() {
